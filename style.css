@@ -1,0 +1,30 @@
+* { box-sizing: border-box; margin: 0; }
+
+
+body { min-height: 100vh; display: grid; place-items: center; background: #eef3ff; font-family: sans-serif; }
+
+
+.calc { width: min(92vw, 340px); background: #14213d; padding: 16px; border-radius: 24px; }
+
+
+#screen { display: block; direction: ltr; text-align: right; color: #fff; font-size: 2.4rem; padding: 20px 8px; overflow-x: auto; white-space: nowrap; }
+
+
+#keys { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; direction: ltr; }
+
+
+button { padding: 18px 0; font-size: 1.4rem; border: 0; border-radius: 14px; background: #fff; cursor: pointer; }
+
+
+
+.op { background: #ffd23f; }
+
+
+.clear { background: #ff8a80; }
+
+
+.zero { grid-column: span 2; }
+
+
+.equal { grid-column: span 2; background:
+ #2746d8; color: #fff; }
